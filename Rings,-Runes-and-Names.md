@@ -254,3 +254,14 @@ The last upgrade is level 5. The weapon gains additional effects.
 - Path of I: The weapon gains weaker effects of the Mending and Regeneration runes (which stacks with the runes themselves). The weapon stays in your inventory upon death.
 - Path of We: The weapon gains further stat boosts. You may change one rune to another rune of your choosing.
 - Path of You: The weapon gains an additional rune, for a total of four. In addition, runes on the weapon will occasionally switch.
+
+
+The four different types of Corundum gems can be used to interact with the runes on weapons:
+
+Sapphire: On a path of I weapon, can change any rune to any other rune, once per level of the weapon. On a path of We weapon, a rune can be rerolled (new one selected from a list of random runes), once per level.
+
+Ruby: On a path of We weapon, a rune can be rerolled (new one selected from a list of random runes), once per level. On a path of You weapon, can reroll a rune to another random rune, once per level.
+
+Padparadscha: Increase the level of your weapon, once per weapon. This gem is very rare.
+
+Star Gem: Reset all uses of other corundum gems on this weapon, letting you use more rerolls or level increases. This gem is incredibly rare.
