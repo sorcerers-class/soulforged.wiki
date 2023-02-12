@@ -1,0 +1,246 @@
+Shortsword: Constructed from a shortsword blade, hilt, and handle. Though it has low damage, its high speed makes up for it, and it has quite good finesse. It has a DC thrust attack which has a short cooldown and low stamina cost.
+
+Speed: Medium (1.2x)
+Size: Small
+Weight: Low
+
+Piercing Damage: Medium-Low (0.7x)
+Blunt Damage: Extremely Low (0.2x)
+Finesse: Medium (10)
+Piercing: Low (0.1x)
+Category: Slashing (S-crits)
+
+DC attack:
+Piercing Damage: 0.5x
+Blunt Damage: 0.2x
+Finesse: 18
+Piercing: 0.8x
+Category: Thrusting (F-crits)
+Stamina Cost: 20
+Special Effects: +0.5 attack reach
+
+---
+Broadsword: Constructed from a broadsword blade, wide hilt, and handle. A balanced weapon, especially for unarmored targets with its high damage regular attack, it has a DC thrust attack, which costs moderate stamina. It also has a HC sweep attack that damages all enemies in front of the user (category slashing). 
+
+Speed: Medium (1x)
+Weight: Medium-Low
+Size: Medium
+
+Piercing Damage: High (1x)
+Blunt Damage: Extremely Low (0.2x)
+Finesse: Medium (8)
+Piercing: Low (0.2x)
+Category: Slashing (S-crits)
+
+DC Attack:
+Piercing Damage: 0.75x
+Blunt Damage: 0.2x
+Finesse: 35
+Piercing: 0.8x
+Category: Thrusting (F-crits)
+Stamina Cost: 20
+Special Effects: +0.5 attack reach
+
+HC Attack:
+Piercing Damage: 0.9x
+Blunt Damage: 0.2x
+Finesse: 1
+Piercing: 0.2x
+Category: Slashing (S-crits)
+Stamina Cost: 30
+Special Effects: Sweeping attack
+
+---
+Longsword: Created with a longsword blade, wide hilt, and long handle. Though it deals very high damage, it is quite slow as a result of its weight and has practically no finesse, making it bad against armored targets. However, it has a DC thrust attack which is decent against armored targets, with a high stamina drain and cooldown, as well as a HC sweep attack that deals damage to all enemies in front of the user (Category slashing). 
+
+Speed: Medium (0.8x)
+Weight: Medium-High
+Size: Large
+
+Piercing Damage: Very High (1.3x)
+Blunt Damage: Very Low (0.25x)
+Finesse: Very Low (3)
+Piercing: Low (0.35x)
+Category: Slashing (S-crits)
+
+DC Attack:
+Piercing Damage: 1x
+Blunt Damage: 0.25x
+Finesse: 10
+Piercing: 0.8x
+Category: Thrusting (F-crits)
+Stamina Cost: 60
+Special Effects: +1 attack reach
+
+HC Attack:
+Piercing Damage: 1.1x
+Blunt Damage: 0.25x
+Finesse: 1
+Piercing: 0.3x
+Category: Slashing (S-crits)
+Stamina Cost: 45
+Special Effects: Sweeping attack
+
+---
+Rapier: Created with a rapier blade, handle, and slim hilt. It is quite a niche weapon, with low damage but high attack speed, and extraordinarily good finesse, making it a fine choice against heavily armed opponents. F-crits have only a 1.2x piercing modifier, but an additional 1.2x finesse multiplier.
+
+Speed: Very High (1.3x)
+Weight: Low
+Size: Medium
+
+Piercing Damage: Low (0.6x)
+Blunt Damage: Exceptionally Low (0.1x)
+Finesse: Extraordinary (20)
+Piercing: Medium-Low (0.4x)
+Category: Thrusting (F-crits)
+
+---
+Spear: Created with a spearhead, binding and very long shaft. Piercing an enemy increases its recharge time. Though fairly slow, the spear has high piercing and increased range, making it a respectable weapon. In addition, it has a HC thrown attack, launching the spear and damaging any opponent the spear lands on (Category thrusting).
+
+Speed: Low (0.5x)
+Weight: Medium-High
+Size: Very Large
+
+Piercing Damage: Medium (0.8x)
+Blunt Damage: Low (0.3x)
+Finesse: Very Low (3)
+Piercing: Very High (1.3x)
+Category: Thrusting (F-crits)
+Special Effects: +1 attack reach
+
+HC Attack:
+Piercing Damage: 0.8x
+Blunt Damage: 0.3x
+Finesse: 0
+Piercing: 1.2x
+Category: Thrusting (F-Crits)
+Stamina cost: 55
+Special Effects: Throw
+
+---
+Mace: Created with a macehead, a binding and short shaft. The mace deals a moderate amount of blunt damage, and no piercing damage. Overall, it is a basic, but hopefully  useful weapon.
+
+Speed: High (1.2x)
+Weight: Medium-High
+Size: Small
+ 
+Piercing Damage: None (0x)
+Blunt Damage: Medium (0.8x)
+Finesse: Medium (10)
+Piercing: None (0x)
+Category: Blunt (D-crits)
+
+---
+Greataxe: Created using a greataxe head, a tough binding and a long shaft. Though it doesn’t have a lot of finesse or pierce, it has a high damage, and can perform a DC slam attack, disabling shields for a bit longer than its blunt damage would usually allow. (Category blunt). This attack costs a decent amount of stamina. It also has a HC sweeping attack, dealing damage to all enemies in front of the user (Category slashing). The sweeping attack deals S-crits. The main attack D-crit activates a slam attack, though with the damage bonus from the crit.
+
+Speed: Low (0.5x)
+Weight: High
+Size: Large
+
+Piercing Damage: High (1.2x)
+Blunt Damage: Medium-Low (0.6x)
+Finesse: Very Low (3)
+Piercing: Medium-Low (0.4x)
+Category: Slashing (D-crits)
+Special Effects: Crits have the stats of the DC attack, without the special effect. They still have the crit damage bonus.
+
+DC Attack:
+Piercing Damage: 1.4x
+Blunt Damage: 0.7x
+Finesse: 1
+Piercing: 0.6x
+Category: Blunt (D-crits)
+Stamina Cost: 50
+Special Effects: 1.4x shield disable cooldown on entity hit, if applicable.
+
+HC Attack:
+Piercing Damage: 1x
+Blunt Damage: 0.4x
+Finesse: 1
+Piercing: 0.3x
+Category: Slashing (S-crits)
+Stamina Cost: 40
+Special Effects: Sweeping attack
+
+---
+Greathammer: Crafted with a tough binding, a greathammer head and a long shaft. The greathammer, more than any other blunt weapon, benefits greatly from additional weight for its damage. Though it doesn’t have a great base damage, it can potentially receive tremendous damage if it weighs enough. It can perform a HC slam attack, dealing blunt damage to all enemies in an area around the user, and disabling a shield if hit (Category blunt). This attack has a very high stamina cost.
+
+Speed: Low (0.35x)
+Weight: Very High
+Size: Large
+
+Piercing Damage: None (0x)
+Blunt Damage: Very High (1.3x)
+Finesse: Almost None (1)
+Piercing: None (0x)
+Category: Blunt (D-crits)
+
+HC Attack:
+Piercing Damage: 0x
+Blunt Damage: 1.4x
+Finesse: 1
+Piercing: 0x
+Category: Blunt (D-crits)
+Stamina Cost: 65
+Special Effects: Deals damage in an area around where it hit (either the ground or an entity). Every 400 weight of the weapon adds 1 more block to the affected radius.
+
+---
+Axe: Crafted using an axe head, a binding and a short shaft. Though it doesn’t have incredible damage, it has decent piercing, and can perform a DC slam attack, disabling shields it hits for a bit longer than usual, as well as dealing High damage (Category blunt). This attack has a quite low stamina cost. The main attack D-crit activates a slam attack, though with the damage bonus from the crit.
+
+Speed: Medium (0.9x)
+Weight: Medium-High
+Size: Small
+
+Piercing Damage: Medium-High (0.9x)
+Blunt Damage: Low (0.5x)
+Finesse: Low (4)
+Piercing: Medium-Low (0.3x)
+Category: Slashing (D-crits)
+Special Effects: Crits have the stats of the DC attack, without the special effect. They still have the crit damage bonus.
+
+DC Attack:
+Piercing Damage: 0.8x
+Blunt Damage: 0.6x
+Finesse: 1
+Piercing: (0.4x)
+Category: Blunt (D-crits)
+Stamina Cost: 15
+Special Effects: 1.2x shield disable cooldown on entity hit, if applicable.
+
+---
+Pickaxe: Crafted using a pickaxe head, a binding and a long shaft. Not a lot of damage, but a very high piercing value, and, well, it’s useful for mining.
+
+Speed: Medium-Low (0.6x)
+Weight: Medium
+Size: Medium
+
+Piercing Damage: Medium (1x)
+Blunt Damage: Low (0.3x)
+Finesse: Low (4)
+Piercing: Very High (1.3x)
+Category: Thrusting (D-crits)
+
+---
+Shovel: Crafted using a shovel head, a binding and a long shaft. Low damage in blunt form. Useful as a tool, not really as a weapon.
+
+Speed: Medium-High (1.3x)
+Weight: Medium
+Size: Medium
+
+Piercing Damage: Exceptionally Low (0.1x)
+Blunt Damage: Medium-Low (0.75x)
+Finesse: Very Low (3)
+Piercing: None (0x)
+Category: Blunt (D-crits)
+
+---
+Hoe: Crafted using a hoe head, a binding and a long shaft. Low damage, but low weight. Useful as a tool, not really as a weapon.
+
+Speed: High (1.4x)
+Weight: Low
+Size: Medium
+
+Piercing Damage: Very low (0.2x)
+Blunt Damage: Very Low (0.2x)
+Finesse: Low (5)
+Category: Blunt (D-crits)
