@@ -1,0 +1,15 @@
+There are a few different types of shields, which generally trade two aspects- angle of coverage, and movement speed while held up. The material of the shield has no impact on movement speed, but it determines its durability and weight, and the weight impacts what weapon you can wield alongside the shield. All shields also provide coverage, in the form of a passive damage reduction that applies before armor. It is subject to piercing like armor is, but all shields receive a 2x toughness multiplier.
+
+Tower shields are the biggest shields, covering a considerable section of a person. However, they severely limit movement speed while held up. They provide a passive 35% coverage.
+
+Round shields protect a smaller portion of the wielder, but allow for more movement speed while held up. They provide a passive 30% coverage.
+
+Heater shields protect quite a small portion of the wielder while held up, but allow for full movement speed. They provide a passive 20% coverage.
+
+Buckler shields are the smallest type of shield, and provide a passive 15% coverage. However, they block a larger area than heater shields, while still allowing full movement.
+
+
+All shields take durability damage upon absorbing an attack. The durability damage taken depends on the strength of the attack.
+The passive coverage provided by shields are all at a 180 degree angle in front of the player, regardless of shield type.
+
+Shields can be disabled by hitting them with a critical hit. Disabling a shield starts a cooldown. As long as the cooldown is active, no shield can be raised, and they provide no passive coverage. The higher the blunt damage of a weapon used to disable the shield, the longer the cooldown on the shield. The heavier the shield is, the longer the cooldown is. In addition, a shield being on cooldown drains 5 stamina per second until it is no longer on cooldown. One can attempt to activate the shield while on cooldown, which increases the speed the cooldown runs out by 2x, but increases stamina drain to 20 per second. If you run out of stamina, the cooldown doesn’t decrease. Attempting the faster shield cooldown can drain your stamina below 0.
