@@ -29,8 +29,8 @@ Ring: Decreases fall damage taken by 20%.
 Weapon: Increases weapon weight cap by 200 while held.
 
 Ring: Increases weapon weight cap by 200, and armor weight cap by 16.
----
 
+---
 **Warmth**
 
 Weapon: Adds 3 fire elemental damage.
