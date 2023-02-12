@@ -5,7 +5,7 @@ Soulforged is a Minecraft mod that aims to improve on and adapt a multitude of M
 ### Modular Equipment
 Tools, weapons and armor made from different materials. They can be modified and enchanted in many ways.
 - [Materials](Materials)
-    - [Material Statistics](MaterialStats)
+    - [Material Statistics](Material Stats)
 
 ### Damage System
 Several types of armor and damage, as armor has coverage, toughness and weight, while there's piercing, blunt, elemental, and magical damage.
